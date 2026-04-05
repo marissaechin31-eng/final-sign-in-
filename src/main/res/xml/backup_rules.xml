@@ -1,0 +1,12 @@
+<TextView
+    android:id="@+id/txtForgot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Forgot Password?"
+    android:textColor="#D91414"
+    android:layout_marginTop="16dp"
+    android:textSize="14sp"
+    android:clickable="true"
+    android:focusable="true"
+    android:textStyle="bold"
+    android:foreground="?attr/selectableItemBackground"/>
